@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_rekap"
+        android:icon="@drawable/rekap"
+        android:title="Data Rekap" />
+    <item
+        android:id="@+id/nav_user"
+        android:icon="@drawable/user"
+        android:title="Data User" />
+    <item
+        android:id="@+id/nav_grafik"
+        android:icon="@drawable/grafik"
+        android:title="Grafik" />
+    <item
+        android:id="@+id/nav_setting"
+        android:icon="@drawable/setting"
+        android:title="Setting" />
+</menu>
